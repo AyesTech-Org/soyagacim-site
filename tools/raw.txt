@@ -1,0 +1,137 @@
+001|Suleyman Eskil|M|1993||||003,002|||Bu sizsiniz
+003|Abdullatif Eskil|M|1965|Türkiye|||007,006|002|001,098,099,100|Babanız
+002|Cennet İnanç|F|1965|Türkiye|||005,004|003|001,098,099,100|Anneniz
+099|Mehmet Akif Eskil|M|||||003,002|||Erkek Kardeşin
+098|Emel Eskil|F|||||003,002|||Kız Kardeşiniz
+100|Sultan Yılmaz (doğum Eskil)|F|||||003,002|||Kız Kardeşiniz
+007|Mehmet Eskil|M|1922|Türkiye|1994||008,009|006|003,075,077,079,081,083,085|büyükbabası olan akrabanız
+006|Sultan Deveci|F|1933|Türkiye|Merhume||010,132|007|003,075,077,079,081,083,085|babaannesi olan akrabanız
+005|Süleyman İnanç|M|1944||2003||146,147|004|002|dedesi olan akrabanız
+004|Elmas Deveci|F|1938|Türkiye|||010,144|005|002|anneannesi olan akrabanız
+075|Eyüp Yaşar Eskil|M|||||007,006|076|122,123,124,125|amcası olan akrabanız
+077|Hatice Eskil|F|||||007,006|078|116,117,121|halası olan akrabanız
+079|Hacer Arıdal (doğum Eskil)|F|||||007,006|080|110,111,112,113,114,115|halası olan akrabanız
+081|Rabiya Arıdal (doğum Eskil)|F|||||007,006|082|105,106,107,108,109|halası olan akrabanız
+083|Fadim Eskil|F|||||007,006|084|104|halası olan akrabanız
+085|Türkan Eskil|F|||||007,006|086|101,102,103|halası olan akrabanız
+008|Eyüp Eskil|M|1886|Türkiye|Merhum||018,019|009|007,060,061,062|büyük büyükbabası olan akrabanız
+009|Fadimana Eskil (doğum Ceylan)|F|1885|Türkiye|Merhume||020,021|008|007,060,061,062|büyük büyükannesi olan akrabanız
+010|süleyman deveci|M|1880|Türkiye|Merhum||133,153|132,144|006,004|büyük dedesi olan akrabanız
+132|Zarife Aytaç|F|||Merhume|||010|006|büyük nenesi olan akrabanız
+146|Ahmet (Hamdi) İnanç|M|||Merhum||148,151|147|005|büyük büyükbabası olan akrabanız
+147|Hafiye Inanc|F|||Merhume||149,150|146|005|büyük büyükannesi olan akrabanız
+144|Elif Deveci (doğum Ermis)|F|||Merhume||157,158|010|004|büyük nenesi olan akrabanız
+122|Yeşim Kaval (doğum Eskil)|F|||||075,076|||kuzini olan akrabanız
+123|Sultan Sendinç (doğum Eskil)|F|||||075,076|||kuzini olan akrabanız
+124|Medine Eskil|F|||||075,076|||kuzini olan akrabanız
+125|Kübra Eskil|F|||||075,076|||kuzini olan akrabanız
+105|İsmail Arıdal|M|||||081,082|||kuzeni olan akrabanız
+106|Mehmet Arıdal|M|||||081,082|||kuzeni olan akrabanız
+107|Samet Arıdal|M|||||081,082|||kuzeni olan akrabanız
+111|Ahmet Arıdal|M|||||079,080|||kuzeni olan akrabanız
+115|Mehmet Akif Arıdal|M|||||079,080|||kuzeni olan akrabanız
+116|İbrahim Eskil|M|||||077,078|||kuzeni olan akrabanız
+121|Mehmet Erol Eskil|M|||Merhum||077,078|||kuzeni olan akrabanız
+101|Yağmur Çınar (doğum Eskil)|F|||||085,086|||kuzini olan akrabanız
+102|Melek Eskil|F|||||085,086|||kuzini olan akrabanız
+103|Damla Eskil|F|||||085,086|||kuzini olan akrabanız
+104|Büşra Eskil|F|||||083,084|||kuzini olan akrabanız
+108|Aysegül Arıdal|F|||||081,082|||kuzini olan akrabanız
+109|Sultan Arıdal|F|||||081,082|||kuzini olan akrabanız
+110|Müslüme Temel (doğum Arıdal)|F|||||079,080|||kuzini olan akrabanız
+112|Gülay Arıdal|F|||||079,080|||kuzini olan akrabanız
+113|Nurgül Arıdal|F|||||079,080|||kuzini olan akrabanız
+114|Sultan Arıdal|F|||||079,080|||kuzini olan akrabanız
+117|Özlem Mutlu (doğum Eskil)|F|||||077,078|||kuzini olan akrabanız
+060|Ibrahim Eskil|M|||Merhum||008,009|087,090|076,078,084,086|büyük amcası olan akrabanız
+061|Irebiye Ergin (doğum Eskil)|F|||Merhume||008,009|063|064,065,066,067,068,070,072|büyük halası olan akrabanız
+062|Müslüme Arıdal (doğum Eskil)|F|||Merhume||008,009|074|080|büyük halası olan akrabanız
+076|Semra Eskil|F|1966|Türkiye|||060,087|075|122,123,124,125|yengesi olan akrabanız
+078|Naci Eskil|M|||Merhum||060,087|077|116,117,121|eniştesi olan akrabanız
+080|Dursun Arıdal|M|||||062,074|079|110,111,112,113,114,115|eniştesi olan akrabanız
+082|Ahmet Arıdal|M||||||081|105,106,107,108,109|eniştesi olan akrabanız
+084|Erol Eskil|M|||||060,087|083|104|eniştesi olan akrabanız
+086|Mehmet Eskil|M|||||060,087|085|101,102,103|eniştesi olan akrabanız
+018|Ömer(Omar) Eskil|M|||Merhum|||019|008,022,023,024|büyükbabasının büyükbabası olan akrabanız
+019|Rukiye(Urkıya) Eskil|F|||Merhume|||018|008,022,023,024|büyükbabasının babaannesi/anneannesi olan akrabanız
+020|Loğman Ceylan|M|||Merhum|||021|009|büyükbabasının büyükbabası olan akrabanız
+021|Heybet|F|||Merhume|||020|009|büyükbabasının babaannesi/anneannesi olan akrabanız
+133|Mustafa Deveci|M|||Merhum|||153|010,151,152,154|babaannesinin/anneannesinin büyükbabası olan akrabanız
+153|Elmas Deveci|F|||Merhume|||133|010,151,152,154|babaannesinin/anneannesinin babaannesi/anneannesi olan akrabanız
+148|Haci Mehmet İnanç|M|||Merhum||155|151|146|büyükbabasının büyükbabası olan akrabanız
+151|Huriye Inanc (doğum Deveci)|F|||Merhume||133,153|148|146|büyükbabasının babaannesi/anneannesi olan akrabanız
+149|Idris|M|||Merhum|||150|147|büyükbabasının büyükbabası olan akrabanız
+150|Ummu Gulsum|F|||Merhume|||149|147|büyükbabasının babaannesi/anneannesi olan akrabanız
+157|Yunus Ermis|M|||Merhum|||158|144|babaannesinin/anneannesinin büyükbabası olan akrabanız
+158|Elif Ermis|F|||Merhume|||157|144|babaannesinin/anneannesinin babaannesi/anneannesi olan akrabanız
+064|Gazi Ergin|M|||Merhum||061,063|||babasının kuzeni olan akrabanız
+065|Mehmet(Erbakan) Ergin|M|||||061,063|||babasının kuzeni olan akrabanız
+066|Fahrettin Ergin|M|||Merhum||061,063|||babasının kuzeni olan akrabanız
+067|Halis Ergin|M|||||061,063|||babasının kuzeni olan akrabanız
+068|Hediye Ergin|F|||||061,063|069||babasının kuzini olan akrabanız
+070|Emetullah Yumuşak (doğum Ergin)|F|||||061,063|071||babasının kuzini olan akrabanız
+072|Makbule Mutlu (doğum Ergin)|F|||Merhume||061,063|073||babasının kuzini olan akrabanız
+022|Hüseyin Eskil|M|||Merhum||018,019|026|025,027,028,029,030,031|büyük büyük amcası/dayısı olan akrabanız
+023|Mehmet Eskil|M|||Merhum||018,019|033|034,035|büyük büyük amcası/dayısı olan akrabanız
+024|Rabiya Eskil|F|||Merhume||018,019|040|041,042,043,048|büyük büyük halası/teyzesi olan akrabanız
+154|Mehmet Deveci|M|||Merhum|Türkiye|133,153|||büyük büyük amcası/dayısı olan akrabanız
+152|Cennet Deveci|F|||Merhume||133,153|||büyük büyük halası/teyzesi olan akrabanız
+087|Medine Eskil (doğum Temel)|F||||||060|076,078,084,086|babasının yengesi olan akrabanız
+090|Adili Eskil|F|||Merhume|||060||babasının yengesi olan akrabanız
+063|Enver Ergin|M|||Merhum|||061|064,065,066,067,068,070,072|babasının eniştesi olan akrabanız
+074|Ahmet Arıdal|M|||Merhum||140,141|062|080|babasının eniştesi olan akrabanız
+155|Ise İnanç|M|||Merhum||156||148|doğrudan ata (5 nesil) olan akrabanız
+025|Eyüp Eskil|M|||||022,026|||büyükbabasının kuzeni olan akrabanız
+027|Tatar Eskil|M|||Merhum||022,026|||büyükbabasının kuzeni olan akrabanız
+028|Raziye Eskil|F|||||022,026|||büyükbabasının kuzini olan akrabanız
+029|Hacer Eskil|F|||||022,026|||büyükbabasının kuzini olan akrabanız
+030|Medine Eskil|F|||||022,026|||büyükbabasının kuzini olan akrabanız
+031|Urkiye Eskil|F|||Merhume||022,026|||büyükbabasının kuzini olan akrabanız
+034|Müslüme Arıdal (doğum Eskil)|F|||Merhume||023,033|036|039|büyükbabasının kuzini olan akrabanız
+035|Rabiya Ergin (doğum Eskil)|F|||Merhume||023,033|037|038|büyükbabasının kuzini olan akrabanız
+041|Mahmud(Kör Mahmut) Ceylan|M|||Merhum||024,040|134,135||büyükbabasının kuzeni olan akrabanız
+042|Müslüme Korkmaz (doğum Ceylan)|F|||Merhume||024,040|||büyükbabasının kuzini olan akrabanız
+043|Huriye(Hürü) Ceylan|F|||Merhume||024,040|044||büyükbabasının kuzini olan akrabanız
+048|Fadimana Noyan (doğum Ceylan)|F|||Merhume||024,040|049||büyükbabasının kuzini olan akrabanız
+069|Mevlüt(Mevlüt Hoca)|M|||Merhum|||068||babasının kuzininin eşi
+071|Mustafa Yumuşak|M||||||070||babasının kuzininin eşi
+073|Muammer Mutlu|M|||Merhum|||072||babasının kuzininin eşi
+140|Bilinmiyor Arıdal|M||||||141|074|büyük halasının kayınpederi
+141|Bilinmiyor Arıdal|F||||||140|074|büyük halasının kayınvalidesi
+026|Gülsüm Ergin|F|||||032|022|025,027,028,029,030,031|büyükbabasının yengesi
+033|Fadimana Eskil (doğum Ceylan)|F|||Merhume|||023|034,035|büyükbabasının yengesi
+040|Kanber(10Başi Emmi) Ceylan|M|||Merhum||046,047|024|041,042,043,048|büyükbabasının eniştesi
+156|Hira Memis İnanç|M|||Merhum||||155|doğrudan ata (6 nesil) olan akrabanız
+038|Gazi Ergin|M|||Merhum||035,037|||2. kuzeni birinci göbek olan akrabanız
+039|Dursun Arıdal|M|17 Şub 1956||||034,036|||2. kuzeni birinci göbek olan akrabanız
+036|Ahmet Arıdal|M|||Merhum|||034|039|büyükbabasının kuzininin eşi
+037|Enver Ergin|M|||Merhum|||035|038|büyükbabasının kuzininin eşi
+032|Hüseyin Ergin|M|||Merhum||||026|büyük büyük amcasının kayınpederi
+134|Hediye(Amaratli) Ceylan|F||||||041||büyükbabasının kuzeninin eşi
+135|Döndü Ceylan|F||||||041||büyükbabasının kuzeninin eşi
+044|Abdurrahman(Yüksecikli Abdurrahman)|M|||Merhum|||043||büyükbabasının kuzininin eşi
+049|Lord Noyan|M|||Merhum|||048||büyükbabasının kuzininin eşi
+046|Bilinmiyor Ceylan|M||||||047|040,045,137|büyük büyük halasının kayınpederi
+047|Bilinmiyor Ceylan|F||||||046|040,045,137|büyük büyük halasının kayınvalidesi
+045|Recep(Kara oğlan) Ceylan|M|||Merhum||046,047|051|050,052,053,054,055,056,091,095,097,136|büyük büyük halasının kayınbiraderi
+137|Fatıma Eskil (doğum Ceylan)|F|||||046,047|138||büyük büyük halasının görümcesi
+056|Mehmet Ceylan|M|||Merhum||045,051|059||büyük büyük halasının eşinin yeğeni
+050|Lale Eskil (doğum Ceylan)|F|||Merhume||045,051|128||büyük büyük halasının eşinin yeğeni
+052|Kanime Ceylan|F|||Merhume||045,051|||büyük büyük halasının eşinin yeğeni
+053|Zekiye Ceylan|F|||Merhume||045,051|058||büyük büyük halasının eşinin yeğeni
+054|Cennet Ceylan|F|||Merhume||045,051|057||büyük büyük halasının eşinin yeğeni
+055|Fadime Ceylan|F|||Merhume||045,051|||büyük büyük halasının eşinin yeğeni
+091|Akife Ceylan|F|||||045,051|092|093|büyük büyük halasının eşinin yeğeni
+095|Döndü Ceylan|F|||Merhume||045,051|096||büyük büyük halasının eşinin yeğeni
+097|Yeter Ceylan|F|||Merhume||045,051|127||büyük büyük halasının eşinin yeğeni
+136|Sultan Bozcahmahmut Sağır Hasanlardan (doğum Ceylan)|F|||||045,051|||büyük büyük halasının eşinin yeğeni
+051|Gökçe(Gökku)|F||||||045|050,052,053,054,055,056,091,095,097,136|büyük büyük halasının eşinin yengesi
+138|Eyüp Eskil|M||||||137||büyük büyük halasının eniştesi
+093|Battal|M|||||091,092|||uzak akraba (torun)
+059|Serif Ceylan|F|||Merhume|||056||uzak akraba (gelin)
+057|Ali(Ipegın ali) Gök|M|||Merhum|||054||uzak akraba (damat)
+058|Osman(Çetenin Osman)|M|||Merhum|||053||uzak akraba (damat)
+092|Davut(Ortakuyulu)|M||||||091|093|uzak akraba (damat)
+096|Mahmut(Kör Mahmut) Ceylan|M||||||095||uzak akraba (damat)
+127|Memiş|M||||||097||uzak akraba (damat)
+128|Eyüp Eskil|M||||||050||uzak akraba (damat)
